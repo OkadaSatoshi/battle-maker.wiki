@@ -1,1 +1,1 @@
-![エラー画像](https://github.com/Grape-from-kai/battle-maker/wiki/images/test.png)
+![エラー画像](https://github.com/Grape-from-kai/battle-maker/wiki/images/error.png)
