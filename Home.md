@@ -1,1 +1,1 @@
-Welcome to the battle-maker wiki!
+![エラー画像]('error.png')
